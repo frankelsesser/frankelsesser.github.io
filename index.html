@@ -1,2 +1,115 @@
-<h1>My Projects</h1>
-<h3>listed:</h3>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project List and Credentials</title>
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #222222;
+            --accent-color: #0066cc;
+            --muted-color: #666666;
+            --border-color: #eaeaea;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+
+        h1, h2, h3 {
+            margin-top: 0;
+        }
+
+        a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .blog-title {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        .post-card {
+            margin-bottom: 50px;
+        }
+
+        .post-title {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+
+        .post-meta {
+            font-size: 0.85rem;
+            color: var(--muted-color);
+            margin-bottom: 15px;
+        }
+
+        .post-excerpt {
+            margin-bottom: 15px;
+        }
+
+        footer {
+            border-top: 1px solid var(--border-color);
+            padding-top: 20px;
+            margin-top: 60px;
+            font-size: 0.85rem;
+            color: var(--muted-color);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="blog-title"><a href="#">DevNotes</a></div>
+        <p>Recent projects list:</p>
+    </header>
+
+    <main>
+        <!-- Blog Post 1 -->
+        <article class="post-card">
+            <h2 class="post-title"><a href="posts/hello-world.html">Hello World: Moving to Static HTML</a></h2>
+            <div class="post-meta">Published on June 3, 2026 • 3 min read</div>
+            <p class="post-excerpt">
+                Why deal with heavy databases and dynamic content rendering when plain text works better?
+                Static websites are incredibly fast, completely secure, and cost next to nothing to host online.
+            </p>
+            <a href="posts/hello-world.html" class="read-more">Read full post →</a>
+        </article>
+
+        <!-- Blog Post 2 -->
+        <article class="post-card">
+            <h2 class="post-title"><a href="posts/css-variables.html">The Beauty of Pure CSS Variables</a></h2>
+            <div class="post-meta">Published on May 28, 2026 • 5 min read</div>
+            <p class="post-excerpt">
+                CSS custom properties make modifications straightforward without requiring complex build configurations.
+                Learn how a small file can efficiently handle quick layout variations or responsive system theme changes.
+            </p>
+            <a href="posts/css-variables.html" class="read-more">Read full post →</a>
+        </article>
+    </main>
+
+    <footer>
+        <p>© 2026 DevNotes. Built natively with semantic HTML.</p>
+    </footer>
+
+</body>
+</html>
